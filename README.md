@@ -17,6 +17,8 @@ Or in a single command:
 brew install --cask WStratos1101/macskua/macskua
 ```
 
+*(If Homebrew 7+ prompts that the tap is untrusted, run `brew trust wstratos1101/macskua` once and re-run the install command.)*
+
 Homebrew automatically selects `MacSkua-<version>-macos-arm64.dmg` on Apple Silicon Macs or `MacSkua-<version>-macos-x64.dmg` on Intel Macs, installs `MacSkua.app` into `/Applications`, and clears the Gatekeeper quarantine attribute (`xattr -cr`).
 
 ## Upgrade
